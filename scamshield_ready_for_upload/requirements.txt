@@ -1,0 +1,11 @@
+aiogram
+fastapi
+uvicorn
+google-generativeai
+sqlalchemy
+python-multipart
+aiohttp
+aiosqlite
+python-dotenv
+loguru
+pillow
